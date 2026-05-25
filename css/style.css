@@ -1,0 +1,104 @@
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial,sans-serif;
+    }
+    body{
+        background-color: rgb(226, 226, 226);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container{
+        width: 400px;
+        background-color: white;
+        padding: 30px;
+        box-shadow: 0 10px 25px rgba(0, 0,0,0.1);
+
+        display: flex;
+        border-radius: 10px;
+        flex-direction: column;
+        /* justify-content: center; */
+        /* align-items: center; */
+        /* margin: 10px; */
+        gap: 15px;
+        transition: 0.3s;
+        /* height: auto; */
+    }
+    #email , #pass{
+        box-sizing: border-box;
+        height: 40px;
+        width: 100%;
+        border-radius: 5px;
+        border: 1px solid rgb(0, 0, 0);
+        transition: 0.3s;
+        font-size: 16px;
+        padding: 10px;
+    }
+    #pass{
+        /* box-sizing: border-box;
+        height: 40px;
+        width: 100%; */
+        /* border-radius: 5px; */
+        border: none;
+        /* padding: 10px;
+        font-size: 16px; */
+    }
+    #pass:focus{
+        border: none;
+        outline: none;
+    }
+    #email:focus {
+        border: 1px solid rgb(43, 76, 226);
+        outline: none;
+    }
+    .passbox{
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        border: 1px solid rgb(0, 0, 0);
+        border-radius: 5px;
+        gap:  10px;
+        transition: 0.3s;
+    }
+    .passbox:focus-within{
+        border: 1px solid rgb(43, 76, 226);
+        outline: none;
+    }
+    #eye{
+        padding-right: 10px;
+        font-size: 20px;
+        cursor: pointer;
+    }
+    h2, #subtitle{
+        margin: 5px;
+    }
+    #subtitle{
+        color: rgb(80, 80, 80);
+        font-size: 14px;
+    }
+    #btn{
+        box-sizing: border-box;
+        height: 40px;
+        width: 100%;
+        background-color: rgb(56, 56, 255);
+        color: white;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+    #btn:hover{
+        background-color: rgb(22, 28, 205);
+        font-size: 18px;
+        transition: 0.3s;
+        transform: scale(1.02);
+    }
+    @media(max-width:500px){
+        .container{
+            width: 90%;
+        }
+    }
